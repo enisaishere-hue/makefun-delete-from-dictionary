@@ -6,6 +6,8 @@ word that has never done a day's work in its life, yet appears in
 every meeting, every deck, every "quick sync" that was neither quick
 nor in sync.
 
+The deletion has to come from the word itself: a filler word nobody would miss, yet everybody keeps using.
+
 The program writes that one word to entry.txt in the output directory
 (MAKEFUN_OUTPUT_DIR, default /output). A command-line argument may
 name the directory instead, but the grader passes none.
